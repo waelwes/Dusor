@@ -27,17 +27,21 @@ export default function Navbar() {
     <nav className={`navbar ${isStickyHeader ? 'scrolled' : ''}`}>
       <div className="container">
         {/* Center: Logo, Nav Links, and Actions */}
-        <div className="navbar-content-group">
-          <Link href="/" className="logo">
-            <img 
-              src={lang === 'ar' ? '/logo/logo.png' : '/logo/Logo_English.png'} 
-              alt="DOSUR" 
-              style={{ 
-                height: '50px', 
-                width: 'auto', 
+        <div className={`navbar-content-group ${lang === 'en' ? 'en-mobile-reverse' : ''}`}>
+          <Link href="/" className="logo" aria-label="Home">
+            <img
+              src={
+                isStickyHeader
+                  ? lang === 'ar' ? '/logo/logo-ar-sticky.svg' : '/logo/logo-en-sticky.svg'
+                  : lang === 'ar' ? '/logo/logo-ar.svg' : '/logo/logo-en.svg'
+              }
+              alt="DOSUR"
+              style={{
+                height: '55px',
+                width: 'auto',
                 display: 'block',
-                objectFit: 'contain'
-              }} 
+                objectFit: 'contain',
+              }}
             />
           </Link>
   
@@ -94,6 +98,8 @@ export default function Navbar() {
             {lang === 'ar' ? 'تواصل معنا' : 'Get in Touch'}
           </Link>
 
+          </div>
+
           {/* Hamburger button — mobile only */}
           <button
             className="hamburger-btn"
@@ -105,7 +111,6 @@ export default function Navbar() {
             <span style={{ display: 'block', width: '22px', height: '2px', background: isStickyHeader ? 'var(--text-main)' : '#ffffff', borderRadius: '2px', transition: 'all 0.3s', transform: menuOpen ? 'translateY(-7px) rotate(-45deg)' : 'none' }} />
           </button>
         </div>
-        </div>
       </div>
 
       {/* Mobile Backdrop Overlay */}
@@ -113,13 +118,25 @@ export default function Navbar() {
 
       {/* Mobile dropdown menu */}
       <div className={`mobile-menu${menuOpen ? ' open' : ''}`}>
-        <div style={{ padding: '0 1.5rem', display: 'flex', justifyContent: lang === 'ar' ? 'flex-start' : 'flex-end', marginBottom: '1rem' }}>
+        <div style={{ padding: '1rem 1.5rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem', borderBottom: '1px solid rgba(0,0,0,0.05)' }}>
+          <Link href="/" onClick={() => setMenuOpen(false)} aria-label="Home" style={{ display: 'flex', alignItems: 'center', marginInlineStart: '-12px' }}>
+            <img
+              src={lang === 'ar' ? '/logo/logo-ar-sticky.svg' : '/logo/logo-en-sticky.svg'}
+              alt="DOSUR"
+              style={{
+                height: '55px',
+                width: 'auto',
+                display: 'block',
+                objectFit: 'contain',
+              }}
+            />
+          </Link>
           <button 
             onClick={() => setMenuOpen(false)}
-            style={{ background: 'none', border: 'none', cursor: 'pointer', padding: '0.5rem', display: 'flex', alignItems: 'center', justifyContent: 'center' }}
+            style={{ background: 'rgba(0,0,0,0.05)', borderRadius: '50%', border: 'none', cursor: 'pointer', width: '36px', height: '36px', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}
             aria-label="Close menu"
           >
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text-main)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--text-main)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <line x1="18" y1="6" x2="6" y2="18"></line>
               <line x1="6" y1="6" x2="18" y2="18"></line>
             </svg>

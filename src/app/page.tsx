@@ -53,7 +53,7 @@ export default function Home() {
 
 
       {/* Brand Green Highlight Banner - 2 Column Split Layout */}
-      <section style={{ background: '#92c26e', color: '#000000', padding: '4.5rem 0', borderBottom: '1px solid rgba(0,0,0,0.1)' }}>
+      <section style={{ background: '#7bae42', color: '#000000', padding: '4.5rem 0', borderBottom: '1px solid rgba(0,0,0,0.1)' }}>
         <div className="container">
           <div className="grid-2" style={{ gap: '4rem', alignItems: 'center' }}>
             {/* Column 1: Localized Content */}
@@ -104,7 +104,7 @@ export default function Home() {
             <h2 style={{ fontSize: '2.5rem', fontWeight: '800', color: '#ffffff', marginBottom: '0' }}>
               {lang === 'ar' ? 'لماذا دوسور للاستشارات التقنية؟' : 'Why Choose Dusor Consulting?'}
             </h2>
-            <div style={{ width: '80px', height: '4px', background: '#92c26e', borderRadius: '2px', margin: '1rem auto 1.5rem auto' }} />
+            <div style={{ width: '80px', height: '4px', background: '#7bae42', borderRadius: '2px', margin: '1rem auto 1.5rem auto' }} />
           </div>
           </ScrollReveal>
 
@@ -112,7 +112,7 @@ export default function Home() {
             {/* Card 1: Expertise */}
             <ScrollReveal animation="fade-up" delay={0}>
             <div style={{ display: 'flex', gap: '1.2rem', height: '100%', background: 'rgba(255, 255, 255, 0.04)', border: '1px solid rgba(146, 194, 110, 0.2)', borderRadius: '16px', padding: '1.5rem', boxShadow: '0 10px 30px rgba(0, 0, 0, 0.3)' }}>
-              <div style={{ background: '#92c26e', color: '#000000', padding: '0.8rem', borderRadius: '12px', display: 'flex', flexShrink: 0, height: 'fit-content' }}>
+              <div style={{ background: '#7bae42', color: '#000000', padding: '0.8rem', borderRadius: '12px', display: 'flex', flexShrink: 0, height: 'fit-content' }}>
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
                   <path d="m9 12 2 2 4-4"/>
@@ -134,7 +134,7 @@ export default function Home() {
             {/* Card 2: Vision 2030 & Sustainability */}
             <ScrollReveal animation="fade-up" delay={100}>
             <div style={{ display: 'flex', gap: '1.2rem', height: '100%', background: 'rgba(255, 255, 255, 0.04)', border: '1px solid rgba(146, 194, 110, 0.2)', borderRadius: '16px', padding: '1.5rem', boxShadow: '0 10px 30px rgba(0, 0, 0, 0.3)' }}>
-              <div style={{ background: '#92c26e', color: '#000000', padding: '0.8rem', borderRadius: '12px', display: 'flex', flexShrink: 0, height: 'fit-content' }}>
+              <div style={{ background: '#7bae42', color: '#000000', padding: '0.8rem', borderRadius: '12px', display: 'flex', flexShrink: 0, height: 'fit-content' }}>
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" />
                   <path d="M12 6V18" />
@@ -158,7 +158,7 @@ export default function Home() {
             {/* Card 3: AI Solutions */}
             <ScrollReveal animation="fade-up" delay={200}>
             <div style={{ display: 'flex', gap: '1.2rem', height: '100%', background: 'rgba(255, 255, 255, 0.04)', border: '1px solid rgba(146, 194, 110, 0.2)', borderRadius: '16px', padding: '1.5rem', boxShadow: '0 10px 30px rgba(0, 0, 0, 0.3)' }}>
-              <div style={{ background: '#92c26e', color: '#000000', padding: '0.8rem', borderRadius: '12px', display: 'flex', flexShrink: 0, height: 'fit-content' }}>
+              <div style={{ background: '#7bae42', color: '#000000', padding: '0.8rem', borderRadius: '12px', display: 'flex', flexShrink: 0, height: 'fit-content' }}>
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
                   <circle cx="12" cy="12" r="4"/>
@@ -180,7 +180,7 @@ export default function Home() {
             {/* Card 4: Precision GIS */}
             <ScrollReveal animation="fade-up" delay={300}>
             <div style={{ display: 'flex', gap: '1.2rem', height: '100%', background: 'rgba(255, 255, 255, 0.04)', border: '1px solid rgba(146, 194, 110, 0.2)', borderRadius: '16px', padding: '1.5rem', boxShadow: '0 10px 30px rgba(0, 0, 0, 0.3)' }}>
-              <div style={{ background: '#92c26e', color: '#000000', padding: '0.8rem', borderRadius: '12px', display: 'flex', flexShrink: 0, height: 'fit-content' }}>
+              <div style={{ background: '#7bae42', color: '#000000', padding: '0.8rem', borderRadius: '12px', display: 'flex', flexShrink: 0, height: 'fit-content' }}>
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <circle cx="12" cy="12" r="10"/>
                   <circle cx="12" cy="12" r="6"/>
@@ -209,7 +209,7 @@ export default function Home() {
           <ScrollReveal animation="fade-up">
           <div style={{ textAlign: 'center', marginBottom: '6rem', padding: '0 2rem' }}>
             <h2 style={{ color: '#000000', fontSize: '2.8rem', fontWeight: '800', lineHeight: '1.2', marginBottom: '0' }}>{t.servicesTitle}</h2>
-            <div style={{ width: '80px', height: '4px', background: '#92c26e', borderRadius: '2px', margin: '1.5rem auto 1.5rem auto' }} />
+            <div style={{ width: '80px', height: '4px', background: '#7bae42', borderRadius: '2px', margin: '1.5rem auto 1.5rem auto' }} />
           </div>
           </ScrollReveal>
 
@@ -266,7 +266,7 @@ export default function Home() {
             <h2 style={{ color: '#000000', fontSize: '2.5rem', fontWeight: '800', marginBottom: '0' }}>
               {lang === 'ar' ? 'مجالات تفوقنا التقني والهندسي' : 'Our Technical & Engineering Sectors'}
             </h2>
-            <div style={{ width: '80px', height: '4px', background: '#92c26e', borderRadius: '2px', margin: '1rem auto 1.5rem auto' }} />
+            <div style={{ width: '80px', height: '4px', background: '#7bae42', borderRadius: '2px', margin: '1rem auto 1.5rem auto' }} />
           </div>
           <div className="grid-5-responsive">
             {[
@@ -336,7 +336,7 @@ export default function Home() {
               <h2 style={{ fontSize: '2.5rem', fontWeight: '800', lineHeight: '1.3', marginBottom: '0', color: '#ffffff' }}>
                 {lang === 'ar' ? 'لماذا نحن الخيار الأمثل؟' : 'Why We Are The Right Choice'}
               </h2>
-              <div style={{ width: '80px', height: '4px', background: '#92c26e', borderRadius: '2px', marginBottom: '1.5rem', marginLeft: lang === 'ar' ? 'auto' : '0', marginRight: lang === 'ar' ? '0' : 'auto', marginTop: '1rem' }} />
+              <div style={{ width: '80px', height: '4px', background: '#7bae42', borderRadius: '2px', marginBottom: '1.5rem', marginLeft: lang === 'ar' ? 'auto' : '0', marginRight: lang === 'ar' ? '0' : 'auto', marginTop: '1rem' }} />
               <p style={{ color: 'rgba(255,255,255,0.75)', fontSize: '1.05rem', lineHeight: '1.7', fontWeight: '500' }}>
                 {lang === 'ar'
                   ? 'نقدم حلولاً متكاملة تجمع بين الخبرة الوطنية والتقنيات الحديثة لتحقيق أهداف التنمية المستدامة، بدءًا من التحليل الاستراتيجي والنمذجة الرقمية وصولاً إلى التنفيذ الميداني والمراقبة لضمان استدامة الموارد وتحقيق أثر اقتصادي واجتماعي ملموس. نوفر دراسات جدوى وتصاميم تنفيذية، ندمج أنظمة إنترنت الأشياء والذكاء الاصطناعي للمراقبة والتحكم، ونعمل على تحسين سلاسل الإمداد لتقليل الهدر وزيادة الكفاءة. كما نوفّر خدمات ما بعد التنفيذ من متابعة ميدانية، تقييم أثر بيئي واجتماعي، وتدريب الفرق المحلية لنقل المعرفة والتشغيل المستدام.'
@@ -380,7 +380,7 @@ export default function Home() {
                     <h4 style={{ margin: 0, fontSize: '1rem', fontWeight: '700', color: '#000000' }}>
                       {item.title}
                     </h4>
-                    <span style={{ fontSize: '1.4rem', fontWeight: '300', color: openAccordion === idx ? '#92c26e' : '#000000', lineHeight: 1 }}>
+                    <span style={{ fontSize: '1.4rem', fontWeight: '300', color: openAccordion === idx ? '#7bae42' : '#000000', lineHeight: 1 }}>
                       {openAccordion === idx ? '−' : '+'}
                     </span>
                   </div>
@@ -405,7 +405,7 @@ export default function Home() {
             <h2 style={{ color: '#000000', fontSize: '2.5rem', fontWeight: '800', lineHeight: '1.3', marginBottom: '0' }}>
               {lang === 'ar' ? 'آراء عملائنا' : 'Customer Testimonials'}
             </h2>
-            <div style={{ width: '80px', height: '4px', background: '#92c26e', borderRadius: '2px', margin: '1rem auto 1.5rem auto' }} />
+            <div style={{ width: '80px', height: '4px', background: '#7bae42', borderRadius: '2px', margin: '1rem auto 1.5rem auto' }} />
             <p style={{ color: 'var(--text-muted)', fontSize: '1.05rem' }}>
               {lang === 'ar' ? 'ما يقوله شركاؤنا عن تجربتهم معنا' : 'What our partners say about working with us'}
             </p>
@@ -439,13 +439,13 @@ export default function Home() {
               onMouseLeave={e => { (e.currentTarget as HTMLDivElement).style.transform = 'translateY(0)'; (e.currentTarget as HTMLDivElement).style.boxShadow = '0 8px 24px rgba(146,194,110,0.06)'; }}
               >
                 {/* Quote mark */}
-                <span style={{ fontSize: '2.5rem', lineHeight: 1, color: '#92c26e', fontFamily: 'Georgia, serif', marginBottom: '-0.5rem' }}>"</span>
+                <span style={{ fontSize: '2.5rem', lineHeight: 1, color: '#7bae42', fontFamily: 'Georgia, serif', marginBottom: '-0.5rem' }}>"</span>
                 <p style={{ color: 'var(--text-muted)', fontSize: '0.85rem', lineHeight: '1.6', margin: 0, flexGrow: 1 }}>
                   {t.quote}
                 </p>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', borderTop: '1px solid rgba(146,194,110,0.12)', paddingTop: '1rem' }}>
                   {/* Avatar circle */}
-                  <div style={{ width: '36px', height: '36px', borderRadius: '50%', background: 'linear-gradient(135deg, #2d6a1f, #92c26e)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+                  <div style={{ width: '36px', height: '36px', borderRadius: '50%', background: 'linear-gradient(135deg, #2d6a1f, #7bae42)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
                     <span style={{ color: '#fff', fontWeight: '700', fontSize: '0.85rem' }}>{t.name.charAt(0)}</span>
                   </div>
                   <div>
@@ -475,7 +475,7 @@ export default function Home() {
               <h2 style={{ color: '#000000', fontSize: '2.5rem', fontWeight: '800', marginBottom: '1rem', lineHeight: '1.2' }}>
                 {lang === 'ar' ? 'هل أنت مستعد لبدء مشروعك؟' : 'Ready to start your project?'}
               </h2>
-              <div style={{ width: '60px', height: '4px', background: '#92c26e', borderRadius: '2px', marginBottom: '1.5rem', marginLeft: lang === 'ar' ? 'auto' : '0', marginRight: lang === 'ar' ? '0' : 'auto' }} />
+              <div style={{ width: '60px', height: '4px', background: '#7bae42', borderRadius: '2px', marginBottom: '1.5rem', marginLeft: lang === 'ar' ? 'auto' : '0', marginRight: lang === 'ar' ? '0' : 'auto' }} />
               <p style={{ color: 'var(--text-muted)', fontSize: '1.1rem', lineHeight: '1.8' }}>
                 {lang === 'ar' 
                   ? 'تواصل معنا الآن للحصول على استشارة فنية مخصصة من نخبة المهندسين والخبراء لضمان نجاح مشروعك بأعلى المعايير العالمية.' 
@@ -546,7 +546,7 @@ export default function Home() {
                     textTransform: 'uppercase',
                     marginTop: '0.5rem'
                   }}
-                  onMouseEnter={(e) => { (e.currentTarget.style.background = '#92c26e'); (e.currentTarget.style.color = '#000000'); (e.currentTarget.style.transform = 'translateY(-2px)'); }}
+                  onMouseEnter={(e) => { (e.currentTarget.style.background = '#7bae42'); (e.currentTarget.style.color = '#000000'); (e.currentTarget.style.transform = 'translateY(-2px)'); }}
                   onMouseLeave={(e) => { (e.currentTarget.style.background = '#000000'); (e.currentTarget.style.color = '#ffffff'); (e.currentTarget.style.transform = 'translateY(0)'); }}
                 >
                   {lang === 'ar' ? 'أرسل الطلب' : 'Submit'}

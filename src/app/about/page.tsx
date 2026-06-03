@@ -44,7 +44,7 @@ export default function About() {
               <h2 style={{ color: '#000000', fontSize: '2.5rem', fontWeight: '800', marginBottom: '0.75rem', lineHeight: '1.2', letterSpacing: '2px', textTransform: 'uppercase' }}>
                 {lang === 'ar' ? 'أهم ما يميز دوسور' : 'ABOUT US'}
               </h2>
-              <div style={{ width: '80px', height: '4px', background: '#92c26e', borderRadius: '2px', margin: '1rem auto 1.5rem auto' }} />
+              <div style={{ width: '80px', height: '4px', background: '#7bae42', borderRadius: '2px', margin: '1rem auto 1.5rem auto' }} />
               <p style={{ maxWidth: '800px', margin: '0 auto', color: 'var(--text-muted)', fontSize: '1.1rem', lineHeight: '1.8', fontWeight: '300' }}>
                 {lang === 'ar'
                   ? 'هذه هي النقاط الأكثر أهمية عن دوسور: من نحن، ماذا نقدم، ولماذا نُعد شريكاً موثوقاً للمشاريع التقنية والزراعية والمائية.'
@@ -332,7 +332,7 @@ export default function About() {
               <h2 style={{ color: '#000000', fontSize: '2.8rem', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '1px' }}>
                 {t.aboutTeamTitle}
               </h2>
-              <div style={{ width: '60px', height: '4px', background: '#92c26e', margin: '1rem auto' }} />
+              <div style={{ width: '60px', height: '4px', background: '#7bae42', margin: '1rem auto' }} />
             </div>
           </ScrollReveal>
 

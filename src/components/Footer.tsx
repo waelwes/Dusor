@@ -12,7 +12,7 @@ export default function Footer() {
       <div className="container grid-4" style={{ paddingBottom: '3rem', gap: '2rem' }}>
         {/* Column 1: Newsletter */}
         <div>
-          <h4 style={{ color: '#92c26e', marginBottom: '1.2rem', fontSize: '1.15rem', fontWeight: '800' }}>
+          <h4 style={{ color: '#7bae42', marginBottom: '1.2rem', fontSize: '1.15rem', fontWeight: '800' }}>
             {lang === 'ar' ? 'النشرة البريدية' : 'Newsletter'}
           </h4>
           <p style={{ fontSize: '0.95rem', color: 'rgba(255,255,255,0.7)', marginBottom: '1rem', lineHeight: '1.6' }}>
@@ -43,7 +43,7 @@ export default function Footer() {
                 padding: '0.8rem 1.2rem',
                 borderRadius: '12px',
                 border: 'none',
-                background: '#92c26e',
+                background: '#7bae42',
                 color: '#000000',
                 fontWeight: '700',
                 cursor: 'pointer',
@@ -51,7 +51,7 @@ export default function Footer() {
                 transition: 'background 0.3s ease, transform 0.2s ease'
               }}
               onMouseEnter={(e) => { (e.currentTarget.style.background = '#ffffff'); (e.currentTarget.style.transform = 'translateY(-2px)'); }}
-              onMouseLeave={(e) => { (e.currentTarget.style.background = '#92c26e'); (e.currentTarget.style.transform = 'translateY(0)'); }}
+              onMouseLeave={(e) => { (e.currentTarget.style.background = '#7bae42'); (e.currentTarget.style.transform = 'translateY(0)'); }}
             >
               {lang === 'ar' ? 'اشتراك' : 'Subscribe'}
             </button>
@@ -60,7 +60,7 @@ export default function Footer() {
 
         {/* Column 2: Navigation Links */}
         <div>
-          <h4 style={{ color: '#92c26e', marginBottom: '1.2rem', fontSize: '1.15rem', fontWeight: '800' }}>
+          <h4 style={{ color: '#7bae42', marginBottom: '1.2rem', fontSize: '1.15rem', fontWeight: '800' }}>
             {lang === 'ar' ? 'روابط سريعة' : 'Quick Links'}
           </h4>
           <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '0.75rem', padding: 0 }}>
@@ -75,12 +75,12 @@ export default function Footer() {
 
         {/* Column 3: Contact Info */}
         <div>
-          <h4 style={{ color: '#92c26e', marginBottom: '1.2rem', fontSize: '1.15rem', fontWeight: '800' }}>
+          <h4 style={{ color: '#7bae42', marginBottom: '1.2rem', fontSize: '1.15rem', fontWeight: '800' }}>
             {lang === 'ar' ? 'معلومات التواصل' : 'Contact Info'}
           </h4>
           <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '0.75rem', padding: 0, color: 'rgba(255,255,255,0.7)', fontSize: '0.95rem' }}>
             <li style={{ display: 'flex', gap: '0.6rem', alignItems: 'flex-start' }}>
-              <div style={{ color: '#92c26e', marginTop: '0.1rem' }}>
+              <div style={{ color: '#7bae42', marginTop: '0.1rem' }}>
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
                   <circle cx="12" cy="10" r="3"></circle>
@@ -89,7 +89,7 @@ export default function Footer() {
               <span style={{ whiteSpace: 'pre-wrap' }}>{t.contactAddress}</span>
             </li>
             <li style={{ display: 'flex', gap: '0.6rem', alignItems: 'center' }}>
-              <div style={{ color: '#92c26e' }}>
+              <div style={{ color: '#7bae42' }}>
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                   <polyline points="22,6 12,13 2,6"></polyline>
@@ -98,7 +98,7 @@ export default function Footer() {
               <span dir="ltr">{t.contactEmailAddress}</span>
             </li>
             <li style={{ display: 'flex', gap: '0.6rem', alignItems: 'center' }}>
-              <div style={{ color: '#92c26e' }}>
+              <div style={{ color: '#7bae42' }}>
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
                 </svg>
@@ -110,7 +110,7 @@ export default function Footer() {
 
         {/* Column 4: Brand Info & Socials */}
         <div>
-          <h4 style={{ color: '#92c26e', marginBottom: '1.2rem', fontSize: '1.15rem', fontWeight: '800' }}>
+          <h4 style={{ color: '#7bae42', marginBottom: '1.2rem', fontSize: '1.15rem', fontWeight: '800' }}>
             {lang === 'ar' ? 'عن الشركة' : 'About Us'}
           </h4>
           <p style={{ fontSize: '0.95rem', lineHeight: '1.6', color: 'rgba(255,255,255,0.7)' }}>{t.footerText}</p>

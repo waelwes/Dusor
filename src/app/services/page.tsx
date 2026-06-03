@@ -35,7 +35,7 @@ export default function Services() {
           <ScrollReveal animation="fade-up">
           <div style={{ textAlign: 'center', marginBottom: '6rem', padding: '0 2rem' }}>
             <h2 style={{ color: '#000000', fontSize: '2.8rem', fontWeight: '800', lineHeight: '1.2', marginBottom: '0' }}>{t.servicesTitle}</h2>
-            <div style={{ width: '80px', height: '4px', background: '#92c26e', borderRadius: '2px', margin: '1.5rem auto 1.5rem auto' }} />
+            <div style={{ width: '80px', height: '4px', background: '#7bae42', borderRadius: '2px', margin: '1.5rem auto 1.5rem auto' }} />
           </div>
           </ScrollReveal>
 

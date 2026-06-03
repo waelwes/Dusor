@@ -96,13 +96,13 @@ export default function ProjectsPage() {
         <div className="container">
           <ScrollReveal animation="fade-up">
             <div style={{ textAlign: 'center' }}>
-              <span style={{ color: '#92c26e', fontSize: '0.85rem', fontWeight: '700', letterSpacing: '2px', textTransform: 'uppercase', marginBottom: '1rem', display: 'block' }}>
+              <span style={{ color: '#7bae42', fontSize: '0.85rem', fontWeight: '700', letterSpacing: '2px', textTransform: 'uppercase', marginBottom: '1rem', display: 'block' }}>
                 {lang === 'ar' ? 'منهجيتنا' : 'Our Methodology'}
               </span>
               <h2 style={{ color: '#000000', fontSize: '2.8rem', fontWeight: '800', marginBottom: '0.75rem', lineHeight: '1.2', letterSpacing: '2px', textTransform: 'uppercase' }}>
                 {lang === 'ar' ? 'كيف نحقق النجاح' : 'How We Deliver Success'}
               </h2>
-              <div style={{ width: '80px', height: '4px', background: '#92c26e', borderRadius: '2px', margin: '1.5rem auto 0 auto' }} />
+              <div style={{ width: '80px', height: '4px', background: '#7bae42', borderRadius: '2px', margin: '1.5rem auto 0 auto' }} />
             </div>
           </ScrollReveal>
         </div>
@@ -119,7 +119,7 @@ export default function ProjectsPage() {
           <div className="grid-3" style={{ gap: '2rem' }}>
             <ScrollReveal animation="fade-up" delay={0}>
               <div style={{ background: 'rgba(20, 20, 20, 0.65)', backdropFilter: 'blur(12px)', padding: '3.5rem 2.5rem', border: '1px solid rgba(255,255,255,0.05)', height: '100%', textAlign: 'center' }}>
-                <span style={{ fontSize: '2.5rem', color: '#92c26e', fontWeight: '800', display: 'block', marginBottom: '1rem' }}>01</span>
+                <span style={{ fontSize: '2.5rem', color: '#7bae42', fontWeight: '800', display: 'block', marginBottom: '1rem' }}>01</span>
                 <h3 style={{ fontSize: '1.2rem', marginBottom: '1rem', fontWeight: '800', color: '#ffffff', textTransform: 'uppercase', letterSpacing: '1px' }}>
                   {lang === 'ar' ? 'الاستكشاف والتخطيط' : 'Discovery & Planning'}
                 </h3>
@@ -131,7 +131,7 @@ export default function ProjectsPage() {
             
             <ScrollReveal animation="fade-up" delay={100}>
               <div style={{ background: 'rgba(20, 20, 20, 0.65)', backdropFilter: 'blur(12px)', padding: '3.5rem 2.5rem', border: '1px solid rgba(255,255,255,0.05)', height: '100%', textAlign: 'center' }}>
-                <span style={{ fontSize: '2.5rem', color: '#92c26e', fontWeight: '800', display: 'block', marginBottom: '1rem' }}>02</span>
+                <span style={{ fontSize: '2.5rem', color: '#7bae42', fontWeight: '800', display: 'block', marginBottom: '1rem' }}>02</span>
                 <h3 style={{ fontSize: '1.2rem', marginBottom: '1rem', fontWeight: '800', color: '#ffffff', textTransform: 'uppercase', letterSpacing: '1px' }}>
                   {lang === 'ar' ? 'التنفيذ الدقيق' : 'Precision Execution'}
                 </h3>
@@ -143,7 +143,7 @@ export default function ProjectsPage() {
 
             <ScrollReveal animation="fade-up" delay={200}>
               <div style={{ background: 'rgba(20, 20, 20, 0.65)', backdropFilter: 'blur(12px)', padding: '3.5rem 2.5rem', border: '1px solid rgba(255,255,255,0.05)', height: '100%', textAlign: 'center' }}>
-                <span style={{ fontSize: '2.5rem', color: '#92c26e', fontWeight: '800', display: 'block', marginBottom: '1rem' }}>03</span>
+                <span style={{ fontSize: '2.5rem', color: '#7bae42', fontWeight: '800', display: 'block', marginBottom: '1rem' }}>03</span>
                 <h3 style={{ fontSize: '1.2rem', marginBottom: '1rem', fontWeight: '800', color: '#ffffff', textTransform: 'uppercase', letterSpacing: '1px' }}>
                   {lang === 'ar' ? 'نتائج مستدامة' : 'Sustainable Results'}
                 </h3>
@@ -165,7 +165,7 @@ export default function ProjectsPage() {
               <h2 style={{ color: '#000000', fontSize: '3rem', fontWeight: '800', marginBottom: '0.75rem', textTransform: 'uppercase', letterSpacing: '2px' }}>
                 {lang === 'ar' ? 'مشاريعنا المميزة' : 'Featured Projects'}
               </h2>
-              <div style={{ width: '80px', height: '4px', background: '#92c26e', borderRadius: '2px', margin: '1rem auto' }} />
+              <div style={{ width: '80px', height: '4px', background: '#7bae42', borderRadius: '2px', margin: '1rem auto' }} />
             </div>
           </ScrollReveal>
 
@@ -179,7 +179,7 @@ export default function ProjectsPage() {
                   <div style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', background: 'linear-gradient(to top, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0.1) 100%)', zIndex: 1, transition: 'background 0.3s ease' }} className="project-overlay" />
                   
                   <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '3rem 2.5rem', zIndex: 2, display: 'flex', flexDirection: 'column', justifyContent: 'flex-end', textAlign: lang === 'ar' ? 'right' : 'left' }}>
-                    <span style={{ display: 'inline-block', marginBottom: '1rem', fontSize: '0.75rem', fontWeight: 800, color: '#92c26e', textTransform: 'uppercase', letterSpacing: '2px' }}>
+                    <span style={{ display: 'inline-block', marginBottom: '1rem', fontSize: '0.75rem', fontWeight: 800, color: '#7bae42', textTransform: 'uppercase', letterSpacing: '2px' }}>
                       {project.category}
                     </span>
                     <h3 style={{ fontSize: '1.6rem', marginBottom: '1rem', color: '#ffffff', fontWeight: 800, lineHeight: '1.3', textTransform: 'uppercase', letterSpacing: '1px' }}>
@@ -247,19 +247,19 @@ export default function ProjectsPage() {
         <div className="container">
           <div className="grid-3" style={{ gap: '3rem', textAlign: 'center' }}>
             <ScrollReveal animation="fade-up" delay={0}>
-              <h3 style={{ fontSize: '4.5rem', fontWeight: '800', color: '#92c26e', marginBottom: '0.5rem', fontFamily: 'monospace' }}>50+</h3>
+              <h3 style={{ fontSize: '4.5rem', fontWeight: '800', color: '#7bae42', marginBottom: '0.5rem', fontFamily: 'monospace' }}>50+</h3>
               <p style={{ fontSize: '1.1rem', textTransform: 'uppercase', letterSpacing: '2px', color: 'rgba(255,255,255,0.7)', fontWeight: '700' }}>
                 {lang === 'ar' ? 'مشروع منجز' : 'Projects Completed'}
               </p>
             </ScrollReveal>
             <ScrollReveal animation="fade-up" delay={100}>
-              <h3 style={{ fontSize: '4.5rem', fontWeight: '800', color: '#92c26e', marginBottom: '0.5rem', fontFamily: 'monospace' }}>10+</h3>
+              <h3 style={{ fontSize: '4.5rem', fontWeight: '800', color: '#7bae42', marginBottom: '0.5rem', fontFamily: 'monospace' }}>10+</h3>
               <p style={{ fontSize: '1.1rem', textTransform: 'uppercase', letterSpacing: '2px', color: 'rgba(255,255,255,0.7)', fontWeight: '700' }}>
                 {lang === 'ar' ? 'سنوات من الخبرة' : 'Years Experience'}
               </p>
             </ScrollReveal>
             <ScrollReveal animation="fade-up" delay={200}>
-              <h3 style={{ fontSize: '4.5rem', fontWeight: '800', color: '#92c26e', marginBottom: '0.5rem', fontFamily: 'monospace' }}>100%</h3>
+              <h3 style={{ fontSize: '4.5rem', fontWeight: '800', color: '#7bae42', marginBottom: '0.5rem', fontFamily: 'monospace' }}>100%</h3>
               <p style={{ fontSize: '1.1rem', textTransform: 'uppercase', letterSpacing: '2px', color: 'rgba(255,255,255,0.7)', fontWeight: '700' }}>
                 {lang === 'ar' ? 'رضا العملاء' : 'Client Satisfaction'}
               </p>
@@ -286,7 +286,7 @@ export default function ProjectsPage() {
                   ? 'دعنا نحول رؤيتك إلى واقع ملموس من خلال خبرتنا العميقة وحلولنا المبتكرة.' 
                   : 'Let us turn your vision into reality with our deep expertise and innovative solutions.'}
               </p>
-              <a href="/contact" style={{ display: 'inline-block', background: '#92c26e', color: '#000000', textDecoration: 'none', padding: '1.2rem 3rem', borderRadius: '50px', fontSize: '1rem', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '2px', transition: 'background 0.3s ease' }}>
+              <a href="/contact" style={{ display: 'inline-block', background: '#7bae42', color: '#000000', textDecoration: 'none', padding: '1.2rem 3rem', borderRadius: '50px', fontSize: '1rem', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '2px', transition: 'background 0.3s ease' }}>
                 {lang === 'ar' ? 'تواصل معنا الآن' : 'Contact Us Today'}
               </a>
             </div>

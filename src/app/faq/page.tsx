@@ -68,7 +68,7 @@ export default function FaqPage() {
               <h2 style={{ color: '#000000', fontSize: '2.5rem', fontWeight: 800, marginBottom: '0.75rem' }}>
                 {lang === 'ar' ? 'أجوبة مختصرة وواضحة' : 'Short, Clear Answers'}
               </h2>
-              <div style={{ width: '80px', height: '4px', background: '#92c26e', borderRadius: '2px', margin: '1rem auto 1.5rem auto' }} />
+              <div style={{ width: '80px', height: '4px', background: '#7bae42', borderRadius: '2px', margin: '1rem auto 1.5rem auto' }} />
               <p style={{ color: 'var(--text-muted)', maxWidth: '760px', margin: '0 auto', lineHeight: '1.8' }}>
                 {lang === 'ar'
                   ? 'FAQ تكمل صفحة المشاريع لأنها تعطي العميل الثقة قبل أن يرسل الاستفسار.'
@@ -89,7 +89,7 @@ export default function FaqPage() {
                       style={{ width: '100%', textAlign: lang === 'ar' ? 'right' : 'left', background: 'transparent', border: 'none', padding: '1.2rem 1.4rem', cursor: 'pointer', display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontFamily: 'inherit' }}
                     >
                       <span style={{ fontSize: '1.05rem', fontWeight: 700, color: '#000000', lineHeight: '1.5' }}>{faq.question}</span>
-                      <span style={{ fontSize: '1.4rem', fontWeight: 300, color: '#92c26e', lineHeight: 1 }}>{open ? '−' : '+'}</span>
+                      <span style={{ fontSize: '1.4rem', fontWeight: 300, color: '#7bae42', lineHeight: 1 }}>{open ? '−' : '+'}</span>
                     </button>
                     {open && (
                       <div style={{ padding: '0 1.4rem 1.3rem', color: 'var(--text-muted)', lineHeight: '1.8' }}>

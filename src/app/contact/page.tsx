@@ -114,7 +114,7 @@ export default function Contact() {
                         direction: ${lang === 'ar' ? 'rtl' : 'ltr'};
                       }
                       .lux-input:focus {
-                        border-bottom: 1px solid #92c26e;
+                        border-bottom: 1px solid #7bae42;
                       }
                       .lux-input::placeholder {
                         color: rgba(255,255,255,0.3);
@@ -145,7 +145,7 @@ export default function Contact() {
                       <input type="text" className="lux-input" placeholder={`${t.companyName || "Company name"} *`} value={formData.companyName} onChange={(e) => setFormData({ ...formData, companyName: e.target.value })} required />
                     </div>
                     
-                    <button type="submit" style={{ marginTop: '1rem', width: '100%', padding: '1.2rem', fontSize: '1rem', letterSpacing: '2px', textTransform: 'uppercase', borderRadius: '50px', fontWeight: '800', cursor: 'pointer', background: '#92c26e', color: '#000000', border: 'none', transition: 'background 0.3s ease' }}>
+                    <button type="submit" style={{ marginTop: '1rem', width: '100%', padding: '1.2rem', fontSize: '1rem', letterSpacing: '2px', textTransform: 'uppercase', borderRadius: '50px', fontWeight: '800', cursor: 'pointer', background: '#7bae42', color: '#000000', border: 'none', transition: 'background 0.3s ease' }}>
                       {t.contactSend || "Submit"}
                     </button>
                   </form>
